@@ -1,0 +1,125 @@
+{
+  "evidence_bundle_profile_version": "0.1",
+  "profile_id": "naic-ai-bulletin-readiness-v0.1",
+  "title": "NAIC AI Model Bulletin (Nov 2023) Readiness Evidence Bundle",
+  "purpose": "Profile of the Evidence Bundle spec scoped to evidence an insurer's program toward the NAIC AI Model Bulletin (Nov 2023) governance expectations and state-DOI adoptions thereof. NOT compliance attestation.",
+  "applies_to": [
+    "admitted-insurer",
+    "surplus-lines-insurer",
+    "reinsurer",
+    "managing-general-agent",
+    "third-party-administrator"
+  ],
+  "obligation_families": [
+    {
+      "code": "governance",
+      "title": "Governance Framework",
+      "bulletin_section": "NAIC AI Model Bulletin §2",
+      "summary": "Written AI program approved by senior management, board-level oversight, defined roles + responsibilities + accountability for AI system outcomes.",
+      "required_evidence_kinds": [
+        "written-ai-program-document",
+        "board-approval-minute-entry",
+        "roles-and-responsibilities-matrix",
+        "ai-system-inventory"
+      ]
+    },
+    {
+      "code": "risk-management",
+      "title": "Risk Management Framework",
+      "bulletin_section": "NAIC AI Model Bulletin §3",
+      "summary": "Risk assessment per AI system covering data quality, fitness-for-purpose, performance, bias, transparency, security, accountability.",
+      "required_evidence_kinds": [
+        "per-system-risk-assessment",
+        "model-card",
+        "data-quality-evaluation",
+        "fitness-for-purpose-evaluation",
+        "performance-metrics-report",
+        "bias-evaluation-report",
+        "transparency-documentation",
+        "security-control-attestation",
+        "incident-response-playbook"
+      ]
+    },
+    {
+      "code": "third-party-ai",
+      "title": "Third-Party AI System Oversight",
+      "bulletin_section": "NAIC AI Model Bulletin §4",
+      "summary": "Due diligence on third-party AI vendors, contractual rights to audit, vendor representations + warranties, ongoing monitoring of vendor-supplied systems.",
+      "required_evidence_kinds": [
+        "vendor-due-diligence-package",
+        "vendor-contract-with-audit-rights",
+        "vendor-representations-and-warranties",
+        "vendor-soc2-or-equivalent",
+        "ongoing-vendor-monitoring-report"
+      ]
+    },
+    {
+      "code": "testing-validation",
+      "title": "Testing + Validation Framework",
+      "bulletin_section": "NAIC AI Model Bulletin §3 + §4",
+      "summary": "Pre-deployment testing, ongoing validation, periodic re-testing, drift monitoring, unfair-discrimination testing, change-management for model updates.",
+      "required_evidence_kinds": [
+        "pre-deployment-validation-report",
+        "periodic-revalidation-report",
+        "drift-monitoring-report",
+        "unfair-discrimination-test-report",
+        "change-management-record"
+      ]
+    },
+    {
+      "code": "consumer-protection",
+      "title": "Consumer Protection + Disclosure",
+      "bulletin_section": "State DOI adoptions (especially NY DFS CL 7 + CO 3 CCR 702-10) layered on the NAIC bulletin floor",
+      "summary": "Consumer notice of AI-assisted decisioning, adverse-action notices grounded in defensible reason codes, human-review pathways, complaint-handling procedures.",
+      "required_evidence_kinds": [
+        "consumer-notice-template",
+        "adverse-action-notice-template-with-reason-codes",
+        "human-review-pathway-documentation",
+        "complaint-handling-procedure"
+      ]
+    },
+    {
+      "code": "state-doi-examination-readiness",
+      "title": "State DOI Examination Readiness",
+      "bulletin_section": "Cross-cutting",
+      "summary": "Records, logs, and reproducibility artifacts a state DOI examiner expects to be able to retrieve on demand.",
+      "required_evidence_kinds": [
+        "state-doi-examination-log",
+        "audit-stream-extract",
+        "model-version-snapshot",
+        "regulatory-correspondence-log"
+      ]
+    }
+  ],
+  "decision_document_requirements": {
+    "required_when_gap_present": true,
+    "fields": [
+      "decision_id",
+      "buyer",
+      "subject",
+      "decision_status",
+      "rationale",
+      "conditions",
+      "publishing",
+      "history"
+    ]
+  },
+  "freshness_windows": {
+    "governance_documents": "P365D",
+    "risk_management_artifacts": "P180D",
+    "third_party_ai_attestations": "P365D",
+    "testing_validation": "P90D",
+    "consumer_protection_templates": "P365D",
+    "state_doi_examination_records": "P730D"
+  },
+  "audit_stream_emission_conventions": {
+    "bundle_published_event_kind": "naic_readiness.bundle_published",
+    "gap_detected_event_kind": "naic_readiness.gap_detected",
+    "remediation_committed_event_kind": "naic_readiness.remediation_committed",
+    "emit_to_pattern": "https://{buyer-domain}/.well-known/audit-stream/naic-readiness/{bundle-id}.json"
+  },
+  "signature": {
+    "required": true,
+    "algorithm": "ed25519"
+  }
+}

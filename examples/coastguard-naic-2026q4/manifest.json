@@ -1,0 +1,49 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "coastguard-naic-2026q4",
+    "subject": "Coastguard Insurance — 2026 Q4 NAIC AI Model Bulletin readiness package",
+    "purpose": "state-doi-examination-readiness",
+    "created_at": "2026-12-15T16:00:00Z",
+    "creator": "compliance-officer@coastguard-insurance.example",
+    "expires_at": "2027-12-15T00:00:00Z",
+    "labels": {
+      "profile": "naic-ai-bulletin-readiness-v0.1",
+      "period": "2026-Q4",
+      "in-scope-ai-systems": ["VendorI ClaimsTriage v3.x", "Coastguard internal RatingEngine v7.4"]
+    }
+  },
+  "items": [
+    {"id": "written-ai-program",                       "path": "content/written-ai-program.pdf",                       "media_type": "application/pdf",   "sha256": "b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1", "size_bytes": 102400, "labels": {"control_family": "governance",                    "control_spec": "written-ai-program-document",            "required_or_recommended": "required"}},
+    {"id": "board-approval",                           "path": "content/board-approval-2026-q4.pdf",                    "media_type": "application/pdf",   "sha256": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2", "size_bytes": 24576,  "labels": {"control_family": "governance",                    "control_spec": "board-approval-minute-entry",            "required_or_recommended": "required"}},
+    {"id": "ai-system-inventory",                      "path": "content/ai-system-inventory.json",                       "media_type": "application/json",  "sha256": "b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3b3", "size_bytes": 16384,  "labels": {"control_family": "governance",                    "control_spec": "ai-system-inventory",                    "required_or_recommended": "required"}},
+    {"id": "vendori-risk-assessment",                  "path": "content/vendori-claimstriage-risk-assessment.json",      "media_type": "application/json",  "sha256": "b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4", "size_bytes": 49152,  "labels": {"control_family": "risk-management",               "control_spec": "per-system-risk-assessment",             "required_or_recommended": "required", "in-scope-ai-system": "VendorI ClaimsTriage v3.x"}},
+    {"id": "vendori-model-card",                       "path": "content/vendori-claimstriage-model-card.json",           "media_type": "application/json",  "sha256": "b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5", "size_bytes": 32768,  "labels": {"control_family": "risk-management",               "control_spec": "model-card",                              "required_or_recommended": "required", "in-scope-ai-system": "VendorI ClaimsTriage v3.x"}},
+    {"id": "vendori-bias-eval",                        "path": "content/vendori-claimstriage-bias-eval.json",            "media_type": "application/json",  "sha256": "b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6b6", "size_bytes": 49152,  "labels": {"control_family": "risk-management",               "control_spec": "bias-evaluation-report",                 "required_or_recommended": "required", "in-scope-ai-system": "VendorI ClaimsTriage v3.x"}},
+    {"id": "vendori-vendor-package",                   "path": "content/vendori-vendor-package.zip",                     "media_type": "application/zip",   "sha256": "b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7b7", "size_bytes": 524288, "labels": {"control_family": "third-party-ai",                "control_spec": "vendor-due-diligence-package",           "required_or_recommended": "required", "in-scope-ai-system": "VendorI ClaimsTriage v3.x"}},
+    {"id": "vendori-contract-audit-rights",            "path": "content/vendori-master-agreement-audit-rights-clause.pdf","media_type": "application/pdf",   "sha256": "b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8", "size_bytes": 102400, "labels": {"control_family": "third-party-ai",                "control_spec": "vendor-contract-with-audit-rights",      "required_or_recommended": "required", "in-scope-ai-system": "VendorI ClaimsTriage v3.x"}},
+    {"id": "vendori-soc2",                             "path": "content/vendori-soc2-type2-2026.pdf",                    "media_type": "application/pdf",   "sha256": "b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9b9", "size_bytes": 614400, "labels": {"control_family": "third-party-ai",                "control_spec": "vendor-soc2-or-equivalent",              "required_or_recommended": "required", "in-scope-ai-system": "VendorI ClaimsTriage v3.x"}},
+    {"id": "vendori-validation-2026q4",                "path": "content/vendori-claimstriage-validation-2026q4.json",    "media_type": "application/json",  "sha256": "bababababababababababababababababababababababababababababababa", "size_bytes": 65536,  "labels": {"control_family": "testing-validation",            "control_spec": "periodic-revalidation-report",           "required_or_recommended": "required", "in-scope-ai-system": "VendorI ClaimsTriage v3.x"}},
+    {"id": "consumer-notice-tpl",                      "path": "content/consumer-notice-template-2026.pdf",              "media_type": "application/pdf",   "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "size_bytes": 16384,  "labels": {"control_family": "consumer-protection",           "control_spec": "consumer-notice-template",               "required_or_recommended": "required"}},
+    {"id": "adverse-action-tpl",                       "path": "content/adverse-action-template-with-fcra-reason-codes.pdf","media_type": "application/pdf","sha256": "bcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc", "size_bytes": 24576,  "labels": {"control_family": "consumer-protection",           "control_spec": "adverse-action-notice-template-with-reason-codes", "required_or_recommended": "required"}},
+    {"id": "audit-stream-extract-2026q4",              "path": "content/audit-stream-extract-2026q4.ndjson",             "media_type": "application/x-ndjson","sha256": "bdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbd", "size_bytes": 819200, "labels": {"control_family": "state-doi-examination-readiness","control_spec": "audit-stream-extract",                    "required_or_recommended": "required"}}
+  ],
+  "relationships": [
+    {"from": "vendori-bias-eval",         "kind": "evaluates", "to": "vendori-model-card"},
+    {"from": "vendori-validation-2026q4", "kind": "evaluates", "to": "vendori-model-card"},
+    {"from": "vendori-bias-eval",         "kind": "addresses", "to": "vendori-risk-assessment"},
+    {"from": "vendori-validation-2026q4", "kind": "addresses", "to": "vendori-risk-assessment"},
+    {"from": "audit-stream-extract-2026q4","kind": "evidences","to": "vendori-validation-2026q4"}
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "signer_key_uri": "https://coastguard-insurance.example/.well-known/keys/naic-readiness-signer.json#k-2026q4",
+    "signature_b64": "ILLUSTRATIVE_PLACEHOLDER_SIGNATURE_FOR_PROFILE_DOCUMENTATION_PURPOSES_ONLY"
+  },
+  "audit_stream_emission": {
+    "emitted_to": "https://coastguard-insurance.example/.well-known/audit-stream/naic-readiness/coastguard-naic-2026q4.json",
+    "events": [
+      {"kind": "naic_readiness.bundle_published", "emitted_at": "2026-12-15T16:00:00Z"}
+    ]
+  }
+}
